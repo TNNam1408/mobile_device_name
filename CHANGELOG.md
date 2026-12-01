@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2026-12-01
+
+- Automated update: Maintenance and improvements.
+
 ## 1.0.4 - 2026-11-21
 
 - Library optimization
